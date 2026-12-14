@@ -135,7 +135,7 @@ This suggests that the higher proportion of active subscriptions with at least o
 
 ## Business Recommendations
 
-Based on the findings, the following areas warrant further investigation:
+Based on the analysis, here are some areas that are recommended for further investigation:
 
 1. **Review Enterprise-plan retention:** Investigate why Enterprise customers on the Enterprise plan have higher cancellation rates than those on the Scale plan. Customer feedback, pricing expectations and plan suitability may provide further insight.
 
