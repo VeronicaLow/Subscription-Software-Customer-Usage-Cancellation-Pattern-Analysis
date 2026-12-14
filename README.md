@@ -10,12 +10,13 @@ PostgreSQL · VS Code
 
 **SQL skills:** JOINs, aggregations, GROUP BY, CASE WHEN, CTEs, window functions and date calculations.
 
+## Lets connect:
+[Go to my LinkedIn](https://www.linkedin.com/in/veronica-low-4a4b931bb/)
+
 ## Dataset
 **Source:** [Analytics Engineering – SaaS Subscriptions & Customer Churn Dataset](https://www.analyticsengineering.com/sql/playground?dataset=saas-subscriptions)
 
 5 related tables: accounts, plans, subscriptions, invoices, payments.
-
-
 
   ## Key findings
 The key findings show the following logical progression of my investigation/analysis of the dataset:
