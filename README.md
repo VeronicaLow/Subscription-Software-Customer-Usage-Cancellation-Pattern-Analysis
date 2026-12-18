@@ -1,5 +1,5 @@
 # Subscription Software Customer Usage and Cancellation Pattern Analysis
-This project uses SQL and PostgreSQL to analyse customer subscriptions, plan usage and cancellation patterns in a Software-as-a-Service (SaaS) business.
+This project uses SQL to analyse customer subscriptions, plan usage and cancellation patterns in a Software-as-a-Service (SaaS) business.
 
 The objective is to understand which customer segments and subscription plans experience higher cancellation rates, investigate patterns that may be associated with customer cancellations, and identify opportunities to improve customer retention.
 
